@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YAY! It's BOGO</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1 class="title">YAY! It's BOGO</h1>
+        
+        <!-- 1 Unit Option -->
+        <div class="price-option" onclick="selectOption(0, event)">
+            <div class="option-header">
+                <div class="radio-wrapper">
+                    <input type="radio" name="unit" class="radio-input" id="unit1">
+                    <span class="radio-custom"></span>
+                </div>
+                <span class="unit-text">1 Unit</span>
+                <span class="discount-badge">10% Off</span>
+                <div class="price-container">
+                    <span class="price">$10.00 USD</span>
+                    <span class="original-price">$24.00 USD</span>
+                </div>
+            </div>
+            <div class="standard-price">Standard Price</div>
+        </div>
+
+        <!-- 2 Unit Option (Most Popular) -->
+        <div class="price-option most-popular" onclick="selectOption(1, event)">
+            <span class="most-popular-tag">MOST POPULAR</span>
+            <div class="option-header">
+                <div class="radio-wrapper">
+                    <input type="radio" name="unit" class="radio-input" id="unit2" checked>
+                    <span class="radio-custom"></span>
+                </div>
+                <span class="unit-text">2 Unit</span>
+                <span class="discount-badge">20% Off</span>
+                <div class="price-container">
+                    <span class="price">$18.00 USD</span>
+                    <span class="original-price">$24.00 USD</span>
+                </div>
+            </div>
+            <div class="options-grid">
+                <div class="options-row">
+                    <div class="option-group">
+                        <div class="option-label">
+                            <span class="label-number">#1</span>
+                            Size & Colour
+                        </div>
+                        <div class="select-group">
+                            <select id="size1">
+                                <option value="s">S</option>
+                                <option value="m">M</option>
+                                <option value="l">L</option>
+                                <option value="xl">XL</option>
+                            </select>
+                            <select id="color1">
+                                <option value="black">Black</option>
+                                <option value="white">White</option>
+                                <option value="blue">Blue</option>
+                                <option value="red">Red</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="option-group">
+                        <div class="option-label">
+                            <span class="label-number">#2</span>
+                            Size & Colour
+                        </div>
+                        <div class="select-group">
+                            <select id="size2">
+                                <option value="s">S</option>
+                                <option value="m">M</option>
+                                <option value="l">L</option>
+                                <option value="xl">XL</option>
+                            </select>
+                            <select id="color2">
+                                <option value="">Colour</option>
+                                <option value="black">Black</option>
+                                <option value="white">White</option>
+                                <option value="blue">Blue</option>
+                                <option value="red">Red</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 3 Unit Option -->
+        <div class="price-option" onclick="selectOption(2, event)">
+            <div class="option-header">
+                <div class="radio-wrapper">
+                    <input type="radio" name="unit" class="radio-input" id="unit3">
+                    <span class="radio-custom"></span>
+                </div>
+                <span class="unit-text">3 Unit</span>
+                <span class="discount-badge">30% Off</span>
+                <div class="price-container">
+                    <span class="price">$24.00 USD</span>
+                    <span class="original-price">$36.00 USD</span>
+                </div>
+            </div>
+            <div class="options-grid">
+                <div class="options-row">
+                    <div class="option-group">
+                        <div class="option-label">
+                            <span class="label-number">#1</span>
+                            Size & Colour
+                        </div>
+                        <div class="select-group">
+                            <select>
+                                <option value="s">S</option>
+                                <option value="m">M</option>
+                                <option value="l">L</option>
+                                <option value="xl">XL</option>
+                            </select>
+                            <select>
+                                <option value="black">Black</option>
+                                <option value="white">White</option>
+                                <option value="blue">Blue</option>
+                                <option value="red">Red</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="option-group">
+                        <div class="option-label">
+                            <span class="label-number">#2</span>
+                            Size & Colour
+                        </div>
+                        <div class="select-group">
+                            <select>
+                                <option value="s">S</option>
+                                <option value="m">M</option>
+                                <option value="l">L</option>
+                                <option value="xl">XL</option>
+                            </select>
+                            <select>
+                                <option value="">Colour</option>
+                                <option value="black">Black</option>
+                                <option value="white">White</option>
+                                <option value="blue">Blue</option>
+                                <option value="red">Red</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+                <div class="options-row" style="margin-top: 10px;">
+                    <div class="option-group">
+                        <div class="option-label">
+                            <span class="label-number">#3</span>
+                            Size & Colour
+                        </div>
+                        <div class="select-group">
+                            <select>
+                                <option value="s">S</option>
+                                <option value="m">M</option>
+                                <option value="l">L</option>
+                                <option value="xl">XL</option>
+                            </select>
+                            <select>
+                                <option value="">Colour</option>
+                                <option value="black">Black</option>
+                                <option value="white">White</option>
+                                <option value="blue">Blue</option>
+                                <option value="red">Red</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="delivery-info">
+            <span class="free-delivery">Free Delivery</span>
+            <span class="total-price">Total : <span id="totalAmount">$18.00 USD</span></span>
+        </div>
+
+        <button class="add-to-cart" onclick="addToCart()">
+            <span>+</span>
+            <span>Add to Cart</span>
+        </button>
+
+        <div class="powered-by">@ Powered by Pumper</div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
